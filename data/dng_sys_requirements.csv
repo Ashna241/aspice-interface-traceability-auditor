@@ -1,0 +1,11 @@
+DNG_Req_ID,Feature_Module,ASIL_Rating,Requirement_Summary
+SYS_REQ_101,FID,QM,Camera Frame Ingestion to FID Inference Engine
+SYS_REQ_102,FID,QM,FID Authentication Result Broadcast over SOME/IP
+SYS_REQ_103,OCPC,ASIL-B,3D ToF & IR Sensor Fusion Input to OCPC Classifier
+SYS_REQ_104,OCPC,ASIL-B,Child Seat Detection Status Transmission to Airbag ECU
+SYS_REQ_105,OOP,ASIL-B,Driver Head-to-Steering Distance Vector Interface
+SYS_REQ_106,OOP,ASIL-B,OOP Airbag Suppression Trigger Signal over CAN-FD
+SYS_REQ_107,SBD,ASIL-A,Optical Buckle & Webbing State to Cluster HMI
+SYS_REQ_108,Heart_Rate,QM,rPPG Facial ROI Signal Stream to Wellness Manager
+SYS_REQ_109,Breathing_Rate,QM,Chest Micro-Motion Radar/IR Interface to Drowsiness Arbiter
+SYS_REQ_110,OCPC,ASIL-B,OCPC Watchdog Heartbeat & Fault Reporting Interface

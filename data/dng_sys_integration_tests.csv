@@ -1,0 +1,9 @@
+Test_Case_ID,Test_Name,Verified_Req_ID,Target_Interface_Name,Execution_Status
+TC_SYS4_001,Verify MIPI Frame Rate & Timestamp Sync,SYS_REQ_101,IF_Cam_RawFrame_MIPI,Passed
+TC_SYS4_002,Verify FID SOME/IP Serialization & Timeout,SYS_REQ_102,IF_FID_AuthStatus,Passed
+TC_SYS4_003,Verify OCPC Shared Memory Zero-Copy Latency,SYS_REQ_103,IF_SensorFusion_PointCloud,Passed
+TC_SYS4_004,Verify OCPC Child Seat CAN-FD E2E CRC,SYS_REQ_104,IF_OCPC_AirbagSuppress,Failed
+TC_SYS4_005,Verify OCPC Child Seat Signal Debounce,SYS_REQ_104,IF_OCPC_AirbagSuppress,Passed
+TC_SYS4_006,Verify OOP Head Vector IPC Boundary Values,SYS_REQ_105,IF_OOP_HeadPoseVector,Passed
+TC_SYS4_007,Verify OOP Airbag Inhibit Signal Latency < 20ms,SYS_REQ_106,IF_OOP_DeployInhibit,Not_Run
+TC_SYS4_008,Verify SBD Buckle State CAN-FD Frame Mapping,SYS_REQ_107,IF_SBD_BeltState_HMI,Passed
